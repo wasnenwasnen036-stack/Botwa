@@ -1,0 +1,15 @@
+{
+  "name": "wa-bot-complete",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.6.1",
+    "pino": "^8.0.0",
+    "qrcode-terminal": "^0.12.0",
+    "node-fetch": "^2.6.7",
+    "ytdl-core": "^4.11.1"
+  }
+}

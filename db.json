@@ -1,0 +1,9 @@
+{
+  "owners": ["6283139440554@s.whatsapp.net"],
+  "bannedWords": ["anjing","bangsat"],
+  "settings": {
+    "antiLink": true,
+    "kickOnLink": false
+  },
+  "users": {}
+}
